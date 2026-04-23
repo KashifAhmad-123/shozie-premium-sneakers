@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHOZIE* — Premium Sneakers</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Google Fonts: Bebas Neue (display) + DM Sans (body)  -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!--  HEADER  -->
+    <header class="header" role="banner">
+      <nav class="navbar" aria-label="Main navigation">
+        <!-- Left nav -->
+        <ul class="navlist" role="list">
+          <li><a href="#" class="nav-link">Mens</a></li>
+          <li><a href="#" class="nav-link">Women</a></li>
+          <li><a href="#" class="nav-link">Kids</a></li>
+          <li><a href="#" class="nav-link">Launch</a></li>
+        </ul>
+
+        <!-- Logo -->
+        <a href="/" class="logo" aria-label="SHOZIE home">SHOZIE*</a>
+
+        <!-- Right nav -->
+        <ul class="navlist" role="list">
+          <li><a href="#" class="nav-link">New Arrivals</a></li>
+          <li><a href="#" class="nav-link">Sale</a></li>
+          <li><a href="#" class="nav-link">Collab</a></li>
+          <li>
+            <a href="#" class="nav-link nav-link--cart" aria-label="Cart">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Hamburger (mobile) -->
+        <button
+          class="hamburger"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Mobile Menu -->
+        <ul
+          class="mobile-navlist"
+          id="mobileMenu"
+          role="list"
+          aria-hidden="true"
+        >
+          <li><a href="#" class="nav-link">Mens</a></li>
+          <li><a href="#" class="nav-link">Women</a></li>
+          <li><a href="#" class="nav-link">Kids</a></li>
+          <li><a href="#" class="nav-link">Launch</a></li>
+          <li><a href="#" class="nav-link">New Arrivals</a></li>
+          <li><a href="#" class="nav-link">Sale</a></li>
+          <li><a href="#" class="nav-link">Collab</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--  MAIN  -->
+    <main id="main-content">
+      <!-- HERO -->
+      <section class="hero" aria-label="Hero section">
+        <h1 class="hero__title">sneakers</h1>
+        <img
+          src="Images/wavy-shape.png"
+          class="hero__wave"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          src="Images/green-sneakers.png"
+          class="hero__shoe"
+          alt="Featured green sneaker"
+        />
+        <div class="hero__sticker" aria-label="Best sneakers badge">
+          <span>#1 BEST<br />SNEAKERS</span>
+        </div>
+        <p class="hero__tagline">
+          Spring–Summer 2026 ready-to-wear collection. Shine with an aura of
+          intrigue, capturing a defiant elegance.
+        </p>
+      </section>
+
+      <!-- MARQUEE BANNER -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>DISCOUNT 50% OUT NOW</span>
+          <span aria-hidden="true">★</span>
+          <span>DISCOUNT 50% OUT NOW</span>
+          <span aria-hidden="true">★</span>
+          <span>DISCOUNT 50% OUT NOW</span>
+          <span aria-hidden="true">★</span>
+          <span>DISCOUNT 50% OUT NOW</span>
+          <span aria-hidden="true">★</span>
+          <span>DISCOUNT 50% OUT NOW</span>
+          <span aria-hidden="true">★</span>
+          <span>DISCOUNT 50% OUT NOW</span>
+          <span aria-hidden="true">★</span>
+        </div>
+      </div>
+
+      <!-- NOTE / STATEMENT -->
+      <div class="statement">
+        <h2 class="statement__text">
+          DIVE INTO A WORLD WHERE EVERY STEP IS A STATEMENT OF
+          <span class="statement__pill">
+            <img
+              src="Images/purple shoe.png"
+              class="statement__pill-img"
+              alt="purple sneaker"
+            />
+          </span>
+          STYLE AND COMFORT WITH OUR EXQUISITE SHOE BRAND
+        </h2>
+      </div>
+
+      <!-- SOCIAL PROOF + CTA PILL -->
+      <div class="proof-bar">
+        <div class="proof-bar__testimonials">
+          <div class="proof-bar__avatars">
+            <img src="/Images/profile1.jpeg" alt="Customer 1" class="avatar" />
+            <img src="/Images/profile2.jpeg" alt="Customer 2" class="avatar" />
+            <img src="/Images/profile3.jpeg" alt="Customer 3" class="avatar" />
+          </div>
+          <h3>100+ Testimonials</h3>
+        </div>
+        <div class="proof-bar__cta">
+          <h3>PICK YOUR SNEAKERS</h3>
+        </div>
+      </div>
+
+      <!-- BUY SECTION -->
+      <div class="buy-section">
+        <h2 class="buy-section__headline">BUY SLEEK.<br />BE CONFIDENT.</h2>
+        <p class="buy-section__copy">
+          Spring–Summer 2026 ready-to-wear collection shines with an aura of
+          intrigue, capturing a defiant elegance.
+        </p>
+      </div>
+
+      <!-- PRODUCT CARDS -->
+      <div class="products" aria-label="Product listing">
+        <article class="product-card">
+          <img src="Images/shoe1.png" alt="Sneaker model 1" />
+          <button class="btn-cart" aria-label="Add sneaker 1 to cart">
+            ADD TO CART
+          </button>
+        </article>
+        <article class="product-card">
+          <img src="Images/shoe2.png" alt="Sneaker model 2" />
+          <button class="btn-cart" aria-label="Add sneaker 2 to cart">
+            ADD TO CART
+          </button>
+        </article>
+        <article class="product-card">
+          <img src="Images/shoe3.png" alt="Sneaker model 3" />
+          <button class="btn-cart" aria-label="Add sneaker 3 to cart">
+            ADD TO CART
+          </button>
+        </article>
+        <article class="product-card">
+          <img src="Images/shoe4.png" alt="Sneaker model 4" />
+          <button class="btn-cart" aria-label="Add sneaker 4 to cart">
+            ADD TO CART
+          </button>
+        </article>
+      </div>
+    </main>
+
+    <!--  FOOTER  -->
+    <footer class="footer" role="contentinfo">
+      <!-- Category intro -->
+      <div class="footer__intro">
+        <h2 class="footer__intro-title">OUR PRODUCTS</h2>
+        <p class="footer__intro-copy">
+          Spring–Summer 2026 ready-to-wear. Capturing a defiant elegance with
+          every step.
+        </p>
+      </div>
+
+      <!-- Category rows -->
+      <div class="category-row">
+        <div class="category-row__inner">
+          <h3>MENS</h3>
+          <div class="category-row__preview">
+            <img src="Images/mens.jpeg" alt="Mens shoes" />
+          </div>
+          <div class="category-row__arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="category-row">
+        <div class="category-row__inner">
+          <h3>WOMENS</h3>
+          <div class="category-row__preview">
+            <img src="Images/womens.jpeg" alt="Womens shoes" />
+          </div>
+          <div class="category-row__arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="category-row">
+        <div class="category-row__inner">
+          <h3>KIDS</h3>
+          <div class="category-row__preview">
+            <img src="Images/kids.jpeg" alt="Kids shoes" />
+          </div>
+          <div class="category-row__arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- PHILOSOPHY SECTION -->
+    <section class="philosophy" aria-label="Brand philosophy">
+      <div class="philosophy__content">
+        <p class="philosophy__label">Our Philosophy</p>
+        <h2 class="philosophy__headline">
+          WE SEE SHOES AS<br />MORE THAN ACCESSORIES
+        </h2>
+      </div>
+      <div class="philosophy__visual">
+        <img src="Images/shoe bg.jpeg" alt="Lifestyle shot of sneakers" />
+        <button class="philosophy__watch-btn">
+          <i class="fa-solid fa-play"></i> WATCH OUR INTRO
+        </button>
+      </div>
+    </section>
+
+    <!-- CONTACT ROW -->
+    <div class="contact-bar">
+      <div class="contact-bar__inner">
+        <h3>CONTACT US</h3>
+        <div class="contact-bar__shoe">
+          <img src="Images/green-sneakers.png" alt="" aria-hidden="true" />
+        </div>
+        <div class="contact-bar__arrow">
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM NAV PILLS -->
+    <nav class="bottom-nav" aria-label="Category quick links">
+      <button>MENS</button>
+      <button>WOMENS</button>
+      <button>KIDS</button>
+      <button>LAUNCH</button>
+    </nav>
+
+    <!-- COPYRIGHT -->
+    <div class="copyright">
+      <p>&copy; 2026 SHOZIE* — All Rights Reserved</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
